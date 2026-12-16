@@ -1,0 +1,4 @@
+WinTAR 1.0
+Copyright (c) 2026 56KGen. All rights reserved.
+Developed by Lý Quí Chung. https://www.wintar.net
+Third-party components retain their respective licenses; see assets/THIRD_PARTY_NOTICES.txt.
