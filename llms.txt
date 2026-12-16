@@ -1,0 +1,32 @@
+# WinTAR
+
+> Compress files and extract RAR, ZIP, 7Z and TAR archives with WinTAR. Free for Windows x64. ZIP AES-256 encryption, split volumes and archive testing.
+
+The download page lists the official Windows packages. Release notes describe changes by version.
+
+## Pages
+
+- [Home](https://wintar.kio.run/)
+- [Download](https://wintar.kio.run/download/)
+- [Terms of use](https://wintar.kio.run/terms/)
+- [Privacy policy](https://wintar.kio.run/privacy/)
+- [License agreement](https://wintar.kio.run/eula/)
+- [Licenses](https://wintar.kio.run/licenses/)
+- [Release notes 1.0.2](https://wintar.kio.run/releases/1.0.2/)
+- [Trang chủ](https://wintar.kio.run/vi/)
+- [Tải xuống](https://wintar.kio.run/vi/download/)
+- [Điều khoản](https://wintar.kio.run/vi/terms/)
+- [Quyền riêng tư](https://wintar.kio.run/vi/privacy/)
+- [Thỏa thuận cấp phép](https://wintar.kio.run/vi/eula/)
+- [Giấy phép](https://wintar.kio.run/vi/licenses/)
+- [Ghi chú phát hành 1.0.2](https://wintar.kio.run/vi/releases/1.0.2/)
+- [Release notes 1.0.0](https://wintar.kio.run/releases/1.0.0/)
+- [Ghi chú phát hành 1.0.0](https://wintar.kio.run/vi/releases/1.0.0/)
+- [Release notes 1.0.1](https://wintar.kio.run/releases/1.0.1/)
+- [Ghi chú phát hành 1.0.1](https://wintar.kio.run/vi/releases/1.0.1/)
+
+## Resources
+
+- [Site map](https://wintar.kio.run/sitemap.xml)
+- [WinTAR page lookup](https://wintar.kio.run/skills/wintar-pages/SKILL.md)
+- [5KBS](https://www.5kbs.com/)
